@@ -70,58 +70,16 @@ Jalankan tanpa argumen untuk masuk ke mode menu interaktif:
 $ ./osint_toolkit.sh
 ```
 
----
-
 ## 📄 Output Laporan
-
-Toolkit ini mendukung output laporan dalam format **TXT** maupun **Markdown (`.md`)**.
 
 Gunakan opsi `--md` di depan perintah untuk menghasilkan laporan Markdown:
 
 ```bash
 $ ./osint_toolkit.sh --md domain example.com
-$ ./osint_toolkit.sh --md ip 1.1.1.1
-$ ./osint_toolkit.sh --md http https://example.com
-$ ./osint_toolkit.sh --md file ./foto.jpg
-```
-
-> 📁 Laporan otomatis tersimpan dengan nama seperti:
-> `osint_report_20250904_123456.md`
-
----
-
-## 🆕 VERSI V2 — 2026
-
-Versi terbaru dengan peningkatan performa dan fitur tambahan:
-
-```bash
-# Analisis domain
-$ ./osint_toolkit_v2.sh domain example.com
-
-# Analisis IP
-$ ./osint_toolkit_v2.sh ip 1.1.1.1
-
-# Analisis header HTTP
-$ ./osint_toolkit_v2.sh http https://example.com
-
-# Analisis metadata file / foto
-$ ./osint_toolkit_v2.sh file ./foto.jpg
-```
-
-### Mode Interaktif V2
-
-```bash
-$ ./osint_toolkit_v2.sh
-```
-
-### Output Laporan V2
-
-```bash
-$ ./osint_toolkit_v2.sh --md domain example.com
 ```
 
 > 📁 Hasil tersimpan otomatis ke file dengan timestamp, misalnya:
-> `osint_report_v2_20260101_090000.md`
+> `osint_report_20260101_090000.md`
 
 ---
 
@@ -130,7 +88,7 @@ $ ./osint_toolkit_v2.sh --md domain example.com
 ```
 osint-spyschools/
 ├── osint_toolkit.sh        # Toolkit versi utama
-├── osint_toolkit_v2.sh     # Toolkit versi V2 2026
+├── LICENSE.txt
 ├── README.md
 └── reports/                # Folder output laporan (auto-generated)
 ```
@@ -147,7 +105,7 @@ osint-spyschools/
 
 ## 👤 Author
 
-**SpySchools**
+**Fariz / Spy Schools**
 - GitHub: [@spyschools](https://github.com/spyschools)
 
 ---
